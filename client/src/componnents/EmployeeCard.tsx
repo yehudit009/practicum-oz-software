@@ -1,18 +1,5 @@
 import React, { useState } from "react"
-import {
-  Card,
-  CardHeader,
-  CardBody,
-  CardFooter,
-  Heading,
-  Text,
-  Badge,
-  Stack,
-  IconButton,
-  Avatar,
-  Collapse,
-  Box,
-} from "@chakra-ui/react"
+import { Card, CardHeader, CardBody, CardFooter, Heading, Text, Badge, Stack, IconButton, Avatar, Collapse, Box,} from "@chakra-ui/react"
 import { DeleteIcon, EditIcon, ChevronDownIcon, ChevronUpIcon } from "@chakra-ui/icons"
 import type { Employee } from "../employeeInterface"
 
